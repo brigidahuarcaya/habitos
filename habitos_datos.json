@@ -1,0 +1,30 @@
+{
+  "personas": [
+    {
+      "nombre": "Maria",
+      "edad": 25,
+      "genero": "femenino"
+    },
+    {
+      "nombre": "Juan",
+      "edad": 40,
+      "genero": "nadar"
+    }
+  ],
+  "habitos": {
+    "Maria": [
+      {
+        "nombre": "correr",
+        "fecha_creacion": "2025-10-07T20:43:18.860415",
+        "total_completados": 0,
+        "racha_actual": 0,
+        "mejor_racha": 0
+      }
+    ],
+    "Juan": []
+  },
+  "registros": {
+    "Maria": {},
+    "Juan": {}
+  }
+}
